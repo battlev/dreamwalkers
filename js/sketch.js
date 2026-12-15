@@ -42,8 +42,8 @@ async function setup() {
   setQuads();
 
   // load in data;
-  let data = await d3.csv('../data/barb_annotated.csv');
-  blendFont = await loadFont("../assets/fonts/Blend Serif.otf");
+  let data = await d3.csv('./data/barb_annotated.csv');
+  blendFont = await loadFont("./assets/fonts/Blend Serif.otf");
 
   // nodes, links, sim
   nodes = data.map((d) => new Dream(d));
